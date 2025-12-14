@@ -1,0 +1,82 @@
+/* Genel Stil Resetleme */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #45939f; /* Mavi tema */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+section {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+
+/* Harita Alanı Stili */
+/* BURASI KRİTİK! HARİTANIN GÖRÜNMESİ İÇİN YÜKSEKLİK ZORUNLUDUR. */
+#mapid {
+    height: 500px; /* Haritanın görünür yüksekliği */
+    width: 100%;
+    margin-top: 20px;
+    border: 1px solid #ddd;
+}
+
+/* Enerji Türlerine Özel Renklendirme (Pop-up'lar için) */
+.tur-rüzgar { color: #00aaff; font-weight: bold; }
+.tur-güneş { color: #ffbb00; font-weight: bold; }
+.tur-jeotermal { color: #e65502; font-weight: bold; }
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Harita Alanı Stili */
+#mapid {
+    height: 500px; /* Haritanın görünür yüksekliği */
+    width: 100%;
+    margin-top: 20px;
+    border: 1px solid #ddd;
+}
+
+/* Enerji Türlerine Özel Renklendirme (Pop-up'lar için) */
+.tur-rüzgar { color: #00aaff; font-weight: bold; }
+.tur-güneş { color: #ffbb00; font-weight: bold; }
+.tur-jeotermal { color: #e65502; font-weight: bold; }
+.tur-hes { color: #004d99; font-weight: bold; }
+.tur-nükleer { color: #800080; font-weight: bold; }
+.tur-doğal { color: #36454F; font-weight: bold; }
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
